@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="hero">
+
+    <video autoplay loop muted playsinline id="video-background">
+        <source src="video/floral.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+       
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-toggle" id="menu-button" aria-expanded="false">☰</button>
+    </nav>
+
+    <div class="hero-content">
+        <h1>Sunshree Shrestha</h1>
+    </div>
+
+</header>
+
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi! I’m Sunshree Shrestha, a tech enthusiast and lifelong learner. I love exploring the world of web development and building small, creative projects that combine technology and design. When I’m not coding, you’ll often find me journaling, writing poems, or indulging in a little shopping. I’m passionate about turning ideas into reality, learning new skills, and sharing my journey with others.
+    </p>
+</section>
+
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">Java</div>
+    </div>
+</section>
+
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div id="projects-grid">
+        <div class="project-card">
+            <h3>Weather App</h3>
+            <p> A weather application that uses an external API to fetch real-time weather data.
+                It also uses <strong>local storage</strong> to save the last searched city.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Taskly</h3>
+            <p>A to-do / task management application built using <strong>Flutter</strong>.
+                Helps users organize daily tasks with a clean and simple interface.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Movie searcher</h3>
+            <p> An application that searches for movies and displays detailed information using a
+                movie API</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contact-form-id">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <div id="form-message"></div>
+</section>
+
+<footer>
+    <p>© 2025 Sunshree Shrestha</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
